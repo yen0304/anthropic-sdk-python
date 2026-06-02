@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.105.3 (2026-06-02)
+
+Full Changelog: [v0.105.2...v0.105.3](https://github.com/anthropics/anthropic-sdk-python/compare/v0.105.2...v0.105.3)
+
+### Chores
+
+* **internal:** fix artifact url ([d96802f](https://github.com/anthropics/anthropic-sdk-python/commit/d96802f33f477b363975f3ea5111088cf1936726))
+* **internal:** fix branch names ([2f27ac9](https://github.com/anthropics/anthropic-sdk-python/commit/2f27ac91c4105a0e9cfee6b0f67ef3e059ba0841))
+* **internal:** update private repo name ([6a84ccb](https://github.com/anthropics/anthropic-sdk-python/commit/6a84ccb7cd5ef937cfed3169242f7cb02d508430))
+
+
+### Documentation
+
+* point security reports to Anthropic's HackerOne program ([#10](https://github.com/anthropics/anthropic-sdk-python/issues/10)) ([95c1de9](https://github.com/anthropics/anthropic-sdk-python/commit/95c1de9b79f113b8739fef1a8a49ac9f41b2d3f0))
+
 ## 0.105.2 (2026-05-29)
 
 Full Changelog: [v0.105.1...v0.105.2](https://github.com/anthropics/anthropic-sdk-python/compare/v0.105.1...v0.105.2)
